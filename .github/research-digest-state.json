@@ -349,6 +349,76 @@
     "times_seen": 1,
     "title": "Weave: Routing-Adaptive Runtime Warp Scheduling for MoE Megakernels"
   },
+  "https://arxiv.org/abs/2611.31231v1": {
+    "first_seen": "2026-11-30",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Euclid Data Release 1 (DR1). Learning machine learning: Investigating the complementarity and biases of strong gravitati"
+  },
+  "https://arxiv.org/abs/2611.35685v1": {
+    "first_seen": "2026-11-30",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Hill numbers for organisms and observers in space: Toward a democratic ecology"
+  },
+  "https://arxiv.org/abs/2611.37426v1": {
+    "first_seen": "2026-11-30",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores"
+  },
+  "https://arxiv.org/abs/2611.37489v1": {
+    "first_seen": "2026-11-30",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "On the Completion Time of Broadcast"
+  },
+  "https://arxiv.org/abs/2611.37532v1": {
+    "first_seen": "2026-11-30",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Anatomy of a Data Pipeline in Deep Learning Training"
+  },
+  "https://arxiv.org/abs/2611.37581v1": {
+    "first_seen": "2026-11-30",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Parallel Block Jacobi SVD with Variable Column Partitioning"
+  },
+  "https://arxiv.org/abs/2611.37708v1": {
+    "first_seen": "2026-11-30",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks"
+  },
+  "https://arxiv.org/abs/2611.37760v1": {
+    "first_seen": "2026-11-30",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Exploration of Infinite Triangular and Hexagonal Grids by Synchronous Robots without Chirality"
+  },
+  "https://arxiv.org/abs/2611.37812v1": {
+    "first_seen": "2026-11-30",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Efficient and Robust Variable Selection in Large-Scale Data via $L^k$-Quantile Regression with Distributed Computation a"
+  },
+  "https://arxiv.org/abs/2611.37869v1": {
+    "first_seen": "2026-11-30",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Learning with Unimatch"
+  },
   "https://bsky.app/profile/adorablesergal.neocities.org/post/3mzc6l5w7gs2f": {
     "first_seen": "2026-11-02",
     "last_score": 2.0,
@@ -384,6 +454,20 @@
     "times_seen": 1,
     "title": "\ud83c\udf89\ud83e\uddee Amicable Numbers is back on BOINC! After finishing the 10\u00b2\u00b9 search (4.8 million pairs found by volunteers!), the proj"
   },
+  "https://bsky.app/profile/boincsynergy.bsky.social/post/3n3d5hzjjok2b": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Can a neural network learn differently when it\u2019s wired like a fruit fly? Phren@home, a new #BOINC project from BitBOINC\u2019"
+  },
+  "https://bsky.app/profile/boincsynergy.bsky.social/post/3n3d5iqhlw22b": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "We\u2019ve added Phren@home to the BOINC Synergy wiki. Start there for a plain-language explanation of the experiment, a brea"
+  },
   "https://bsky.app/profile/csolisr.hub.azkware.net.ap.brid.gy/post/3mxdjlb2mi4z2": {
     "first_seen": "2026-10-19",
     "last_score": 0.0,
@@ -397,6 +481,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "This isn't sci-fi, but something that's already done daily. As a single example, IBM's World Community Grid allows peopl"
+  },
+  "https://bsky.app/profile/dylanmadeley.bsky.social/post/3n37xtwze4k2r": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "These projects can be manually selected through BOINC. You can find more information at scienceunited.org #ScienceUnited"
   },
   "https://bsky.app/profile/fms2000.bsky.social/post/3mz4yhxtmxc2d": {
     "first_seen": "2026-11-02",
@@ -453,6 +544,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Hier aber k\u00f6nnt ihr an \u00e4hnlichen Projekten teilnehmen (s.u.). Aber ... (von BOINC) ... um zu entscheiden, ob ihr an eine"
+  },
+  "https://bsky.app/profile/justinbuist.bsky.social/post/3n3f4la63ac2r": {
+    "first_seen": "2026-11-30",
+    "last_score": 2.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "I've used a 24 core Xeon station as a space heater before. BOINC is kinda handy for that, plus it's all science!"
   },
   "https://bsky.app/profile/keab42.bsky.social/post/3mzee2l336k2u": {
     "first_seen": "2026-11-09",
@@ -594,6 +692,13 @@
     "times_seen": 1,
     "title": "If you have spare compute lying around and would like to help with the large stack of OCR work ahead of us, please join "
   },
+  "https://bsky.app/profile/werewolfpack.bsky.social/post/3n3jylbzquc26": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Mine is this running endurance tests and Windows 11 with boinc from 2010"
+  },
   "https://github.com/CMU-CREATE-Lab/deep-smoke-machine": {
     "first_seen": "2026-11-02",
     "last_score": 12.5,
@@ -622,6 +727,13 @@
     "times_seen": 1,
     "title": "Dudebaker/Gadgets-Additions"
   },
+  "https://github.com/Dukotah/cicada3301": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.1,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Dukotah/cicada3301"
+  },
   "https://github.com/Haidra-Org/horde-worker-reGen": {
     "first_seen": "2026-10-26",
     "last_score": 18.7,
@@ -635,6 +747,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "KnowFlow/KnowFlow_AWM"
+  },
+  "https://github.com/MBlenn/amdgpu-ocl": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "MBlenn/amdgpu-ocl"
   },
   "https://github.com/OpenDosimeter/OpenDosimeter": {
     "first_seen": "2026-11-16",
@@ -671,6 +790,27 @@
     "times_seen": 1,
     "title": "SChernykh/Amicable"
   },
+  "https://github.com/SpuelMett/Boinc-Home-Assistant-Integration": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.2,
+    "status": "new",
+    "times_seen": 1,
+    "title": "SpuelMett/Boinc-Home-Assistant-Integration"
+  },
+  "https://github.com/chausner/BoincRpc": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.2,
+    "status": "new",
+    "times_seen": 1,
+    "title": "chausner/BoincRpc"
+  },
+  "https://github.com/douglasmiranda/dockerfiles": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.1,
+    "status": "new",
+    "times_seen": 1,
+    "title": "douglasmiranda/dockerfiles"
+  },
   "https://github.com/dylanrees/citizen-science": {
     "first_seen": "2026-10-19",
     "last_score": 33.3,
@@ -691,6 +831,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "emissions-api/emissions-api"
+  },
+  "https://github.com/ethan-dorta/Distri-Node": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.9,
+    "status": "new",
+    "times_seen": 1,
+    "title": "ethan-dorta/Distri-Node"
   },
   "https://github.com/ethan-dorta/Distri.js": {
     "first_seen": "2026-11-23",
@@ -720,6 +867,13 @@
     "times_seen": 1,
     "title": "getlantern/unbounded"
   },
+  "https://github.com/invpe/GridShell": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.2,
+    "status": "new",
+    "times_seen": 1,
+    "title": "invpe/GridShell"
+  },
   "https://github.com/jppf-grid/JPPF": {
     "first_seen": "2026-11-09",
     "last_score": 7.2,
@@ -733,6 +887,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "krapcys1-maker/adaptive-agent-memory-research"
+  },
+  "https://github.com/makeasnek/BOINCThermostat": {
+    "first_seen": "2026-11-30",
+    "last_score": 1.1,
+    "status": "new",
+    "times_seen": 1,
+    "title": "makeasnek/BOINCThermostat"
   },
   "https://github.com/makeasnek/FindTheMag2": {
     "first_seen": "2026-11-16",
@@ -775,6 +936,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "petals-infra/chat.petals.dev"
+  },
+  "https://github.com/poshtkohi/pads": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.8,
+    "status": "new",
+    "times_seen": 1,
+    "title": "poshtkohi/pads"
   },
   "https://github.com/profullstack/c0mpute": {
     "first_seen": "2026-11-23",
@@ -866,6 +1034,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "zach7036/BirdNET-Pi-Enhanced-Version"
+  },
+  "https://mastodon.me.uk/@stardot/117677661836238258": {
+    "first_seen": "2026-11-30",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Since I linked my garden office thermostat to my office PC's # BOINC instance it's nice knowing that even though cold da"
   },
   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeUpfY3BzWjFYTTRpVktSc1RmdERQQVhSam1jbFZsU3ZYTEtHR1FzNnpRb19UbnRNRWo5cGdJdFFIVTRfN2ZjTlhJTDM4eFpFSTNMTlZQbm9Md0JXYlA3YnRsdlI2STNLd0RjRXhja0tURU9kZ0Jha2g5b0pXNGZJQk9GeXJJNC1sSjdjSm5RQWV0eXZqSXNGYnJJUE9NNFY5bXdpWTVtWEZ1TFVPWFVxSXl2R2d0a01WQ3JNcWU5TVJrV2dkX3VWSVlQTXdoUVU2aXF1Vk1tLUh5RUJiREg1Wg?oc=5": {
     "first_seen": "2026-11-09",
