@@ -419,6 +419,83 @@
     "times_seen": 1,
     "title": "Different Parallelism, Same Bits: Bitwise-Consistent LLM Reinforcement Learning with Unimatch"
   },
+  "https://arxiv.org/abs/2612.07442v1": {
+    "first_seen": "2026-12-07",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Minority Dynamics with Small Samples"
+  },
+  "https://arxiv.org/abs/2612.07603v1": {
+    "first_seen": "2026-12-07",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving"
+  },
+  "https://arxiv.org/abs/2612.07671v1": {
+    "first_seen": "2026-12-07",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Unequal exposure to air pollution shapes distinct cooperative regimes"
+  },
+  "https://arxiv.org/abs/2612.07691v1": {
+    "first_seen": "2026-12-07",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "A multi-trajectory feasibility pump with shared-matrix batched PDLP on Ascend neural processing units"
+  },
+  "https://arxiv.org/abs/2612.07696v1": {
+    "first_seen": "2026-12-07",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Short Signature-Free Transactions in Byzantine Consensus"
+  },
+  "https://arxiv.org/abs/2612.07778v1": {
+    "first_seen": "2026-12-07",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "What a KV-Cache Trace Must Preserve for Replay"
+  },
+  "https://arxiv.org/abs/2612.07806v1": {
+    "first_seen": "2026-12-07",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Verifiable Task Lifecycles for Autonomous Economic Agents Using Distributed Ledgers"
+  },
+  "https://arxiv.org/abs/2612.07902v1": {
+    "first_seen": "2026-12-07",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "CENT$: Cost-Efficient Token Serving at Scale"
+  },
+  "https://arxiv.org/abs/2612.07910v1": {
+    "first_seen": "2026-12-07",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "A Complexity Trichotomy for Distributed Testing of Minor-Closed Properties in Bounded-Degree Networks"
+  },
+  "https://arxiv.org/abs/2612.07960v1": {
+    "first_seen": "2026-12-07",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Shoal: Hundreds of docked ligands per second on a single GPU"
+  },
+  "https://bsky.app/profile/1of1research.bsky.social/post/3n3ta3skqm22l": {
+    "first_seen": "2026-12-07",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Wildcard: $GRC Gridcoin rewards real science: BOINC projects on a home computer, a wallet beacon, and pay for verified r"
+  },
   "https://bsky.app/profile/adorablesergal.neocities.org/post/3mzc6l5w7gs2f": {
     "first_seen": "2026-11-02",
     "last_score": 2.0,
@@ -468,6 +545,34 @@
     "times_seen": 1,
     "title": "We\u2019ve added Phren@home to the BOINC Synergy wiki. Start there for a plain-language explanation of the experiment, a brea"
   },
+  "https://bsky.app/profile/boincsynergy.bsky.social/post/3n3ypzlrs2s2k": {
+    "first_seen": "2026-12-07",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "SPT is BACK - now SPT 2027! Symmetric Prime Tuples has restarted on BOINC to hunt symmetric tuples of consecutive primes"
+  },
+  "https://bsky.app/profile/boincsynergy.bsky.social/post/3n3yq34rh422k": {
+    "first_seen": "2026-12-07",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "New to SPT? Start with the BOINC Synergy wiki: boincsynergy.ca/wiki/SPT It covers the full story \u2014 history from Stop@Hom"
+  },
+  "https://bsky.app/profile/boincsynergy.bsky.social/post/3n3yrrnv55k22": {
+    "first_seen": "2026-12-07",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "It's official: Radioactive@Home is back! The BOINC volunteer computing project mapping background gamma radiation with U"
+  },
+  "https://bsky.app/profile/cosmeffect.com/post/3n3s6as4hgk2k": {
+    "first_seen": "2026-12-07",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "If all the data centers had to have a percentage of their time dedicated to running BOINC projects, and say they were al"
+  },
   "https://bsky.app/profile/csolisr.hub.azkware.net.ap.brid.gy/post/3mxdjlb2mi4z2": {
     "first_seen": "2026-10-19",
     "last_score": 0.0,
@@ -503,6 +608,27 @@
     "times_seen": 1,
     "title": "Silly Sam Altman. I've been donating my computing resources for decades with BOINC."
   },
+  "https://bsky.app/profile/franciscopolis.bsky.social/post/3n3ylnks6ss2c": {
+    "first_seen": "2026-12-07",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "boinc.berkeley.edu"
+  },
+  "https://bsky.app/profile/ghostynewt.bsky.social/post/3n3m5kv72gc2e": {
+    "first_seen": "2026-12-07",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "ohh interesting ! about how much does it cost to contribute at p50, p75, p90? and: why is implementing \u201cBOINC, but for L"
+  },
+  "https://bsky.app/profile/happyrobot33.bsky.social/post/3n3ryidhqv22j": {
+    "first_seen": "2026-12-07",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Not me finding out something mustve been fixed in BOINC leading to the past month + iah not crunching anything bc i had "
+  },
   "https://bsky.app/profile/hectorespert.bsky.social/post/3mxoo46l7o32m": {
     "first_seen": "2026-10-19",
     "last_score": 0.0,
@@ -533,6 +659,13 @@
   },
   "https://bsky.app/profile/hectorespert.bsky.social/post/3n2v3tmnq6i2g": {
     "first_seen": "2026-11-23",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "#HomeAssistant apps for #BOINC Contribute to scientific research projects from your Home Assistant instance. \ud83d\ude80 New relea"
+  },
+  "https://bsky.app/profile/hectorespert.bsky.social/post/3n3qnqkgw2m23": {
+    "first_seen": "2026-12-07",
     "last_score": 1.0,
     "status": "new",
     "times_seen": 1,
@@ -607,6 +740,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "BOINC\u3067CPU\u3076\u3093\u56de\u3057\u3066\u305f\u3053\u308d\u304c\u61d0\u304b\u3057\u3044\u306d\u2026\u96fb\u6c17\u4ee3\u4e0a\u304c\u3063\u305f\u306e\u3067\u4e45\u3057\u304f\u56de\u3057\u3066\u306a\u3044\u3051\u3069"
+  },
+  "https://bsky.app/profile/month-of-august.bsky.social/post/3n3psgz7nxs2d": {
+    "first_seen": "2026-12-07",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Oh and the virus repurposes the hardware to crunch Folding@Home or BOINC projects' work units"
   },
   "https://bsky.app/profile/neilrieck.bsky.social/post/3my7zf5jjfs2k": {
     "first_seen": "2026-10-19",
@@ -699,6 +839,13 @@
     "times_seen": 1,
     "title": "Mine is this running endurance tests and Windows 11 with boinc from 2010"
   },
+  "https://github.com/Brainchip-Inc/symphony-akida": {
+    "first_seen": "2026-12-07",
+    "last_score": 0.8,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Brainchip-Inc/symphony-akida"
+  },
   "https://github.com/CMU-CREATE-Lab/deep-smoke-machine": {
     "first_seen": "2026-11-02",
     "last_score": 12.5,
@@ -733,6 +880,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Dukotah/cicada3301"
+  },
+  "https://github.com/DuongNAD/OxideSwarm": {
+    "first_seen": "2026-12-07",
+    "last_score": 0.7,
+    "status": "new",
+    "times_seen": 1,
+    "title": "DuongNAD/OxideSwarm"
   },
   "https://github.com/Haidra-Org/horde-worker-reGen": {
     "first_seen": "2026-10-26",
@@ -888,6 +1042,13 @@
     "times_seen": 1,
     "title": "krapcys1-maker/adaptive-agent-memory-research"
   },
+  "https://github.com/lichess-org/fishnet": {
+    "first_seen": "2026-12-07",
+    "last_score": 95.2,
+    "status": "new",
+    "times_seen": 1,
+    "title": "lichess-org/fishnet"
+  },
   "https://github.com/makeasnek/BOINCThermostat": {
     "first_seen": "2026-11-30",
     "last_score": 1.1,
@@ -1034,6 +1195,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "zach7036/BirdNET-Pi-Enhanced-Version"
+  },
+  "https://infosec.exchange/@scottwilson/117735304933503744": {
+    "first_seen": "2026-12-07",
+    "last_score": 9.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "@ north I have 2 desktops that stay on all the time, because they have a # BOINC client running projects. I support Milk"
   },
   "https://mastodon.me.uk/@stardot/117677661836238258": {
     "first_seen": "2026-11-30",
@@ -1223,5 +1391,12 @@
     "status": "new",
     "times_seen": 1,
     "title": "\ud83c\udf89\ud83e\uddee Amicable Numbers is back on BOINC! After finishing the 10\u00b2\u00b9 search (4.8 million pairs found by volunteers!), the proj"
+  },
+  "https://universeodon.com/@BOINCSynergy/117736110205516446": {
+    "first_seen": "2026-12-07",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "SPT IS BACK \u2014 Welcome to SPT 2027! The BOINC project Symmetric Prime Tuples (SPT) has restarted with a new home and a ne"
   }
 }
