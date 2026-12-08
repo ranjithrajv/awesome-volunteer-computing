@@ -144,6 +144,7 @@ Academic insights and deep technical dives into distributed volunteer computing.
 - 📄 **[Boltz-1: Open-source biomolecular structure prediction](https://doi.org/10.1101/2024.11.19.624167)** (bioRxiv, 2024) - First open-source model matching AlphaFold3 accuracy. ([Repo](https://github.com/jwohlwend/boltz))
 - 📄 **[Cislunar Orbit Stability Census via VC](https://doi.org/10.20944/preprints202604.0498.v2)** (Preprints, 2026) - Uses BOINC and deep learning for 1M orbit stability analysis.
 - 📄 **[Distributed Deep Learning Using VC-Like Paradigm](https://arxiv.org/abs/2103.08894)** (arXiv, 2021) - 70-90% cost reduction using volunteer computing paradigm for distributed deep learning.
+- 📄 **[One Token Late: Splitting a Language Model Across Home Computers with One Network Exchange per Token](https://doi.org/10.5281/zenodo.24913809)** (Zenodo, 2026) - Runs one language model across home computers as narrow full-depth towers that exchange small messages one token later, so the machines talk once per token; tested at small scale, including machines that fail mid-answer. ([Repo](https://github.com/deepnile-org/deepnile-research))
 
 ---
 
