@@ -489,6 +489,76 @@
     "times_seen": 1,
     "title": "Shoal: Hundreds of docked ligands per second on a single GPU"
   },
+  "https://arxiv.org/abs/2612.17110v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Identifying Expert Labelling for Rubin Difference Detectives"
+  },
+  "https://arxiv.org/abs/2612.17547v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "The Real-Bogus Machine Learning Model for the Vera C. Rubin Observatory"
+  },
+  "https://arxiv.org/abs/2612.20123v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "An Ontology Extension for Reproducible Workflow Energy and Carbon Accounting"
+  },
+  "https://arxiv.org/abs/2612.20134v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "ScaleShift: Shifting Block Scales to Accelerate Decode Attention on NVFP4 KV Caches"
+  },
+  "https://arxiv.org/abs/2612.20158v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Arc-Sensitive Gossiping in Directed Radio Networks"
+  },
+  "https://arxiv.org/abs/2612.20169v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Kustodian: Discovering Cloud Telemetry Semantics for Agentic Querying"
+  },
+  "https://arxiv.org/abs/2612.20183v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Generating Representative Microservice Benchmarks with Palette"
+  },
+  "https://arxiv.org/abs/2612.20271v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Learning Libraries of Scheduling Heuristics with Verifiable Rewards"
+  },
+  "https://arxiv.org/abs/2612.20311v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning"
+  },
+  "https://arxiv.org/abs/2612.20313v1": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "NexTron: Next-Generation Training Engine for Frontier Models"
+  },
   "https://bsky.app/profile/1of1research.bsky.social/post/3n3ta3skqm22l": {
     "first_seen": "2026-12-07",
     "last_score": 0.0,
@@ -565,6 +635,20 @@
     "status": "new",
     "times_seen": 1,
     "title": "It's official: Radioactive@Home is back! The BOINC volunteer computing project mapping background gamma radiation with U"
+  },
+  "https://bsky.app/profile/boincsynergy.bsky.social/post/3n46cnqrusk23": {
+    "first_seen": "2026-12-15",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "New BOINC project: Strabon@Home is open! Your computer searches Sentinel-2 satellite images from the Aegean to Korea for"
+  },
+  "https://bsky.app/profile/boincsynergy.bsky.social/post/3n46cq2txlc23": {
+    "first_seen": "2026-12-15",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Full article on the BOINC Synergy wiki with infobox, statistics, ladders, privacy terms and scientific publications: boi"
   },
   "https://bsky.app/profile/cosmeffect.com/post/3n3s6as4hgk2k": {
     "first_seen": "2026-12-07",
@@ -671,6 +755,34 @@
     "times_seen": 1,
     "title": "#HomeAssistant apps for #BOINC Contribute to scientific research projects from your Home Assistant instance. \ud83d\ude80 New relea"
   },
+  "https://bsky.app/profile/hectorespert.bsky.social/post/3n4gb6ei6fv25": {
+    "first_seen": "2026-12-15",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "#HomeAssistant apps for #BOINC Contribute to scientific research projects from your Home Assistant instance. \ud83d\ude80 New relea"
+  },
+  "https://bsky.app/profile/hectorespert.bsky.social/post/3n4gejrql4q2y": {
+    "first_seen": "2026-12-15",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "#HomeAssistant apps for #BOINC Contribute to scientific research projects from your Home Assistant instance. \ud83d\ude80 New relea"
+  },
+  "https://bsky.app/profile/hectorespert.bsky.social/post/3n4gejsb2ri2t": {
+    "first_seen": "2026-12-15",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "#HomeAssistant apps for #BOINC Contribute to scientific research projects from your Home Assistant instance. \ud83d\ude80 New relea"
+  },
+  "https://bsky.app/profile/hectorespert.bsky.social/post/3n4gejt62hj2o": {
+    "first_seen": "2026-12-15",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "#HomeAssistant apps for #BOINC Contribute to scientific research projects from your Home Assistant instance. \ud83d\ude80 New relea"
+  },
   "https://bsky.app/profile/isegrimm.bsky.social/post/3n2defubqg22i": {
     "first_seen": "2026-11-16",
     "last_score": 9.0,
@@ -699,12 +811,26 @@
     "times_seen": 1,
     "title": "I run Tor & BOINC 24/7. That\u2019s optional (for me)."
   },
+  "https://bsky.app/profile/kencf0618.bsky.social/post/3n4mzpui32s2e": {
+    "first_seen": "2026-12-15",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "16G is the sweet spot for my purposes (running BOINC & Einstein@Home), particularly given that I have a Ryzen 5 for ever"
+  },
   "https://bsky.app/profile/laufina.bsky.social/post/3mxcmtjnyfk2y": {
     "first_seen": "2026-10-19",
     "last_score": 0.0,
     "status": "new",
     "times_seen": 1,
     "title": "finished my last boinc tasks for a while it feels so strange :( wish i had a nice working pc at my mom's house but it's "
+  },
+  "https://bsky.app/profile/livinglinux.bsky.social/post/3n4gaypdif22e": {
+    "first_seen": "2026-12-15",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Join the search for 22-digit amicable numbers with BOINC. You can even join with RISC-V chips. Currently my SpacemiT K3 "
   },
   "https://bsky.app/profile/megaslippers.net/post/3mzedstey4k23": {
     "first_seen": "2026-11-09",
@@ -761,6 +887,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "\u30a8\u30fc\u30a2\u30a4\u3067BOINC\u307f\u305f\u3044\u306a\u306e\u304c\u51fa\u3066\u304d\u305f\u3089\u5b89\u304f\u306a\u3063\u305f\u308a\u3059\u308b\u306e\u304b\u306a\u304f\u3089\u3044\u3059\u304e\u3048\u4e00\u751f\u6642\u671f\u304c\u60aa\u3044"
+  },
+  "https://bsky.app/profile/osapon.mstdn.nere9.help.ap.brid.gy/post/3n4gqfqgegtq2": {
+    "first_seen": "2026-12-15",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "\u4eca\u671f\u3082BOINC\u3092\u56de\u3057\u59cb\u3081\u305f\u304c\u3001BOINCstats\u304c\u3076\u3063\u58ca\u308c\u3066\u3044\u308b\u306e\u304b\u3001\u3042\u3061\u3053\u3061\u6570\u5b57\u304c\u304a\u304b\u3057\u3044\u3002"
   },
   "https://bsky.app/profile/professorlynx.bsky.social/post/3n2i4agvuwc2q": {
     "first_seen": "2026-11-23",
@@ -839,6 +972,20 @@
     "times_seen": 1,
     "title": "Mine is this running endurance tests and Windows 11 with boinc from 2010"
   },
+  "https://dev.to/im-shafiqurehman/designing-a-distributed-compute-platform-running-containers-on-machines-behind-nat-and-cgnat-4hkh": {
+    "first_seen": "2026-12-15",
+    "last_score": 8.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Designing a Distributed Compute Platform: Running Containers on Machines Behind NAT and CGNAT Without Exposing Public Po"
+  },
+  "https://github.com/ArchiveBox/good-karma-kit": {
+    "first_seen": "2026-12-15",
+    "last_score": 40.3,
+    "status": "new",
+    "times_seen": 1,
+    "title": "ArchiveBox/good-karma-kit"
+  },
   "https://github.com/Brainchip-Inc/symphony-akida": {
     "first_seen": "2026-12-07",
     "last_score": 0.8,
@@ -902,6 +1049,13 @@
     "times_seen": 1,
     "title": "KnowFlow/KnowFlow_AWM"
   },
+  "https://github.com/Lonero-Team/Decentralized-Internet": {
+    "first_seen": "2026-12-15",
+    "last_score": 52.6,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Lonero-Team/Decentralized-Internet"
+  },
   "https://github.com/MBlenn/amdgpu-ocl": {
     "first_seen": "2026-11-30",
     "last_score": 1.0,
@@ -918,9 +1072,10 @@
   },
   "https://github.com/OpenGammaProject/Open-Gamma-Detector": {
     "first_seen": "2026-10-19",
-    "last_score": 38.0,
+    "last_score": 39.6,
+    "last_seen": "2026-12-15",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "OpenGammaProject/Open-Gamma-Detector"
   },
   "https://github.com/OpenHumans/open-humans": {
@@ -950,6 +1105,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "SpuelMett/Boinc-Home-Assistant-Integration"
+  },
+  "https://github.com/Wonderfall/dockerfiles": {
+    "first_seen": "2026-12-15",
+    "last_score": 39.1,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Wonderfall/dockerfiles"
   },
   "https://github.com/chausner/BoincRpc": {
     "first_seen": "2026-11-30",
@@ -1398,5 +1560,12 @@
     "status": "new",
     "times_seen": 1,
     "title": "SPT IS BACK \u2014 Welcome to SPT 2027! The BOINC project Symmetric Prime Tuples (SPT) has restarted with a new home and a ne"
+  },
+  "https://universeodon.com/@BOINCSynergy/117751698049130308": {
+    "first_seen": "2026-12-15",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "New BOINC project alert: Strabon@Home is now open! Strabon@Home is a volunteer computing project that searches satellite"
   }
 }
