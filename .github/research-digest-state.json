@@ -559,6 +559,76 @@
     "times_seen": 1,
     "title": "NexTron: Next-Generation Training Engine for Frontier Models"
   },
+  "https://arxiv.org/abs/2612.30702v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Layer-wise Client Geometry for Personalized Federated Learning"
+  },
+  "https://arxiv.org/abs/2612.30793v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Obligo: Serving Hybrid LLM Agents via Recovery Obligations"
+  },
+  "https://arxiv.org/abs/2612.30896v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "AIEHalide: Compiling Halide to Spatial NPU Dataflow with Constrained Autoscheduling"
+  },
+  "https://arxiv.org/abs/2612.30928v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Universally Optimal CONGEST Broadcast"
+  },
+  "https://arxiv.org/abs/2612.31001v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Performance- and Memory-Aware GPU Acceleration of HEALPix Spherical Convolution"
+  },
+  "https://arxiv.org/abs/2612.31074v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Silent Self-Stabilizing Low Treedepth Coloring"
+  },
+  "https://arxiv.org/abs/2612.31103v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference"
+  },
+  "https://arxiv.org/abs/2612.31105v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving"
+  },
+  "https://arxiv.org/abs/2612.31162v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "State Lower Bounds for Population Protocols"
+  },
+  "https://arxiv.org/abs/2612.31242v1": {
+    "first_seen": "2026-12-21",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "A near-linear $(1+\u03b5)$-approximation for MVC in Congest"
+  },
   "https://bsky.app/profile/1of1research.bsky.social/post/3n3ta3skqm22l": {
     "first_seen": "2026-12-07",
     "last_score": 0.0,
@@ -649,6 +719,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Full article on the BOINC Synergy wiki with infobox, statistics, ladders, privacy terms and scientific publications: boi"
+  },
+  "https://bsky.app/profile/breakytime.bsky.social/post/3n4vbmiiu5226": {
+    "first_seen": "2026-12-21",
+    "last_score": 2.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "I'm doing Einstein@Home through BOINC now. My lord am I addicted. It is beyond satisfying, though complicated to keep it"
   },
   "https://bsky.app/profile/cosmeffect.com/post/3n3s6as4hgk2k": {
     "first_seen": "2026-12-07",
@@ -789,6 +866,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Hier aber k\u00f6nnt ihr an \u00e4hnlichen Projekten teilnehmen (s.u.). Aber ... (von BOINC) ... um zu entscheiden, ob ihr an eine"
+  },
+  "https://bsky.app/profile/jqjousatechenglish.bsky.social/post/3n534dtdv3r25": {
+    "first_seen": "2026-12-21",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Volunteer Computing Seeks Transformer Weights #lsbmt #transformer #volunteercomputing #BreakingNewsUSA"
   },
   "https://bsky.app/profile/justinbuist.bsky.social/post/3n3f4la63ac2r": {
     "first_seen": "2026-11-30",
@@ -937,6 +1021,13 @@
     "times_seen": 1,
     "title": "Microsoft exposes a campaign using trojanized installers. See how Inno Setup trojanized installers silently deploy World"
   },
+  "https://bsky.app/profile/senjoutarou.bsky.social/post/3n4tuuvkmvs2j": {
+    "first_seen": "2026-12-21",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "\u304b\u304f\u8a00\u3046\u4ffa\u3082\u51ac\u5834\u306f3950X\u3068RTX3090\u3092\u5168\u958b\u3067\u56de\u3057\u3066\u6696\u623f\u306b\u3057\u3066\u308b BOINC\u3068Folding@Home\u3060\u304b\u3089AI\u5229\u7528\u306b\u6bd4\u3079\u308b\u3068\u793e\u4f1a\u8ca2\u732e\u5ea6\u304c\u9ad8\u3044"
+  },
   "https://bsky.app/profile/solodeveloping.bsky.social/post/3mzt6co57i22r": {
     "first_seen": "2026-11-09",
     "last_score": 0.0,
@@ -958,12 +1049,40 @@
     "times_seen": 1,
     "title": "Wer nicht nur Proteine falten lassen will, findet hier ein Citizen Science Projekt, das eins unterst\u00fctzen m\u00f6chte. boinc."
   },
+  "https://bsky.app/profile/techpyon.bsky.social/post/3n4rwcfq5qk24": {
+    "first_seen": "2026-12-21",
+    "last_score": 7.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "\u30c7\u30fc\u30bf\u30bb\u30f3\u30bf\u30fc\u3068\u3044\u3046\u304b\u30b3\u30f3\u30d4\u30e5\u30fc\u30bf\u306e\u5ec3\u71b1\u3092\u5229\u7528\u3059\u308b\u53d6\u308a\u7d44\u307f\u306f\u3057\u305f\u3053\u3068\u304c\u3042\u308b\u3002\u6614\u30de\u30a4\u30cb\u30f3\u30b0\u3068\u304bBOINC\u3067\u690d\u7269\u306e\u6e29\u5ba4\u3092\u52a0\u6e29\u3057\u3066\u305f\u3002"
+  },
+  "https://bsky.app/profile/techpyon.bsky.social/post/3n4rwvamj7k24": {
+    "first_seen": "2026-12-21",
+    "last_score": 9.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "\u3053\u308c\u304c\u305d\u308c\u3002Linux\u3067BOINC\u52d5\u304b\u3057\u3066\u3001\u690d\u7269\u306e\u6e29\u5ba4\u3092\u52a0\u6e29\u3057\u3066\u3044\u305f\u3002\u30ac\u30e9\u30af\u30bf\u30d1\u30fc\u30c4\u3092\u7d44\u307f\u5408\u308f\u305b\u3066\u3002\u30b3\u30f3\u30d4\u30e5\u30fc\u30bf\u306e\u6392\u71b1\u5229\u7528\u3002\u96fb\u6c17\u4ee3\u306f\u304b\u304b\u308b\u3051\u3069\u3001\u5358\u7d14\u306a\u30d2\u30fc\u30bf\u30fc\u3068\u540c\u3058\u96fb\u6c17\u4ee3\u3067\u3082\u526f\u7523\u7269\u3067BOINC\u306b\u8ca2\u732e\u3067\u304d\u308b\u3068\u3044\u3046\u3002\u4e3b\u306b\u767d\u8840\u75c5\u3068\u304b\u306e\u89e3\u6790\u304b\u306a\u3002 "
+  },
+  "https://bsky.app/profile/techpyon.bsky.social/post/3n4rx74sbrc24": {
+    "first_seen": "2026-12-21",
+    "last_score": 2.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "BOINC\u3082AI\u4ee5\u964d\u306f\u305f\u3076\u3093\u5ec3\u308c\u3066\u304d\u305f\u3002 \u30b3\u30ed\u30ca\u798d\u306e\u3068\u304d\u306f\u9811\u5f35\u3063\u3066\u305f\u3088\u3002"
+  },
   "https://bsky.app/profile/trevorgoodyear.bsky.social/post/3myqh5tziis2m": {
     "first_seen": "2026-10-26",
     "last_score": 0.0,
     "status": "new",
     "times_seen": 1,
     "title": "If you have spare compute lying around and would like to help with the large stack of OCR work ahead of us, please join "
+  },
+  "https://bsky.app/profile/wahakamaboko.misskey.io.ap.brid.gy/post/3n56sim4pe542": {
+    "first_seen": "2026-12-21",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "sandy\u304a\u5144\u3055\u3093\u3060\u3063\u305f\u9803\u306bBOINC\u3067\u3076\u3093\u56de\u3057\u3066\u305f\u3053\u3068\u304c\u3042\u308b CPU\u5168\u30b3\u30a2100%\u8cbc\u308a\u4ed8\u3044\u3066\u30cb\u30c3\u30b3\u30ea"
   },
   "https://bsky.app/profile/werewolfpack.bsky.social/post/3n3jylbzquc26": {
     "first_seen": "2026-11-30",
@@ -1009,9 +1128,10 @@
   },
   "https://github.com/DesconBelgrade/Klimerko": {
     "first_seen": "2026-10-26",
-    "last_score": 14.0,
+    "last_score": 14.3,
+    "last_seen": "2026-12-21",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "DesconBelgrade/Klimerko"
   },
   "https://github.com/Dudebaker/Gadgets-Additions": {
@@ -1037,9 +1157,10 @@
   },
   "https://github.com/Haidra-Org/horde-worker-reGen": {
     "first_seen": "2026-10-26",
-    "last_score": 18.7,
+    "last_score": 19.5,
+    "last_seen": "2026-12-21",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "Haidra-Org/horde-worker-reGen"
   },
   "https://github.com/KnowFlow/KnowFlow_AWM": {
@@ -1088,8 +1209,9 @@
   "https://github.com/Ricks-Lab/gpu-utils": {
     "first_seen": "2026-10-26",
     "last_score": 15.3,
+    "last_seen": "2026-12-21",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "Ricks-Lab/gpu-utils"
   },
   "https://github.com/SChernykh/Amicable": {
@@ -1129,9 +1251,10 @@
   },
   "https://github.com/dylanrees/citizen-science": {
     "first_seen": "2026-10-19",
-    "last_score": 33.3,
+    "last_score": 33.9,
+    "last_seen": "2026-12-21",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "dylanrees/citizen-science"
   },
   "https://github.com/emadehsan/marsjs": {
@@ -1255,9 +1378,10 @@
   },
   "https://github.com/petals-infra/chat.petals.dev": {
     "first_seen": "2026-10-26",
-    "last_score": 31.9,
+    "last_score": 32.0,
+    "last_seen": "2026-12-21",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "petals-infra/chat.petals.dev"
   },
   "https://github.com/poshtkohi/pads": {
@@ -1276,9 +1400,10 @@
   },
   "https://github.com/pyinat/pyinaturalist": {
     "first_seen": "2026-10-26",
-    "last_score": 18.8,
+    "last_score": 19.4,
+    "last_seen": "2026-12-21",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "pyinat/pyinaturalist"
   },
   "https://github.com/r-map/rmap": {
@@ -1298,8 +1423,9 @@
   "https://github.com/samchon/tgrid": {
     "first_seen": "2026-10-26",
     "last_score": 16.7,
+    "last_seen": "2026-12-21",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "samchon/tgrid"
   },
   "https://github.com/sau412/arikado_gridcoin_pool": {
@@ -1332,9 +1458,10 @@
   },
   "https://github.com/wq/wq": {
     "first_seen": "2026-10-26",
-    "last_score": 26.4,
+    "last_score": 26.3,
+    "last_seen": "2026-12-21",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "wq/wq"
   },
   "https://github.com/wq/wq.app": {
