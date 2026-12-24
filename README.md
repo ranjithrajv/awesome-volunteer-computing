@@ -120,6 +120,7 @@ Scientific and research projects powered by public computing contributions.
 - 🔢 **[LODA](https://boinc.loda-lang.org/loda/)** - Mathematics project using LODA language to find integer sequences and patterns.
 - 🧪 **[DENIS@Home](https://denis.usj.es/denisathome/)** - Medical physiology research from San Jorge University studying human physiological systems.
 - 🔢 **[GIMPS](https://www.mersenne.org/)** ([Wikidata](https://www.wikidata.org/wiki/Q330607)) - Great Internet Mersenne Prime Search, discovered the largest known prime in 2024 (41M digits).
+- 🐝 **[Primehive](https://adityarawat2007.github.io/primehive/)** ([Repo](https://github.com/Adityarawat2007/primehive)) [![GitHub stars](https://img.shields.io/github/stars/Adityarawat2007/primehive)](https://github.com/Adityarawat2007/primehive/stargazers) [![GitHub forks](https://img.shields.io/github/forks/Adityarawat2007/primehive)](https://github.com/Adityarawat2007/primehive/network) [![GitHub last commit](https://img.shields.io/github/last-commit/Adityarawat2007/primehive)](https://github.com/Adityarawat2007/primehive/commits/main) - Free Windows app that uses idle time to find Proth primes (20,000 digits and up), each proven and re-checked on a second machine.
 - 📊 **[distributed.net](https://www.distributed.net/)** - Cryptographic challenges and optimal Golomb ruler searches, completed OGR-28 in 2022.
 
 #### Wikipedia: List of Volunteer Computing Projects
