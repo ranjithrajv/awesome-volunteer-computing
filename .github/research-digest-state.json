@@ -629,6 +629,76 @@
     "times_seen": 1,
     "title": "A near-linear $(1+\u03b5)$-approximation for MVC in Congest"
   },
+  "https://arxiv.org/abs/2612.40527v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "RSI-Scale: Evolving Agentic Data Synthesis Systems at Scale in Minutes"
+  },
+  "https://arxiv.org/abs/2612.40534v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "TokenBox: Reusing Vision Tokens for Fast and Efficient VLM Serving"
+  },
+  "https://arxiv.org/abs/2612.40541v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "From One Bit to Logarithmic Messages: Efficient Computation in Anonymous Dynamic Networks"
+  },
+  "https://arxiv.org/abs/2612.40677v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "TorchSpec: A Framework for Disaggregated Speculative Decode Training"
+  },
+  "https://arxiv.org/abs/2612.40826v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "PanPipe: Generalized Sequence Pipeline Parallelism across Attention Mechanisms for Long-Context LLM Training"
+  },
+  "https://arxiv.org/abs/2612.40870v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "TEMPO: Bridging Signal Temporal Logic and Stream Processing for Scalable Monitoring"
+  },
+  "https://arxiv.org/abs/2612.40873v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "A Queue-Theoretic Framework for High-Throughput Computed Tomography"
+  },
+  "https://arxiv.org/abs/2612.40918v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Optimal Distributed Exact Sampling of Colorings of Trees"
+  },
+  "https://arxiv.org/abs/2612.41088v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "FlowStencil: Accelerating Stencil Computation on Arm SME"
+  },
+  "https://arxiv.org/abs/2612.41375v1": {
+    "first_seen": "2026-12-28",
+    "last_score": 3.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Compressed Planning for In-Place Interval Relocation: Unit Write Amplification and Bounded-Scratch Parallelism"
+  },
   "https://bsky.app/profile/1of1research.bsky.social/post/3n3ta3skqm22l": {
     "first_seen": "2026-12-07",
     "last_score": 0.0,
@@ -902,6 +972,20 @@
     "times_seen": 1,
     "title": "16G is the sweet spot for my purposes (running BOINC & Einstein@Home), particularly given that I have a Ryzen 5 for ever"
   },
+  "https://bsky.app/profile/kencf0618.bsky.social/post/3n5lzqb372k2n": {
+    "first_seen": "2026-12-28",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Decided the wisest course was to have Computer Depot put Einstein together (Ryzen 9, BOINC/Einstein@Home). Free Jazz is "
+  },
+  "https://bsky.app/profile/kencf0618.bsky.social/post/3n5pcwmy5es2k": {
+    "first_seen": "2026-12-28",
+    "last_score": 0.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Suddenly Einstein@Home isn\u2019t a BOINC project\u203d I got a Ryzen 9 to search for neutron stars, etc. for the bragging rights!"
+  },
   "https://bsky.app/profile/laufina.bsky.social/post/3mxcmtjnyfk2y": {
     "first_seen": "2026-10-19",
     "last_score": 0.0,
@@ -1105,6 +1189,13 @@
     "times_seen": 1,
     "title": "ArchiveBox/good-karma-kit"
   },
+  "https://github.com/BOINC/boinc-autodock-vina": {
+    "first_seen": "2026-12-28",
+    "last_score": 0.8,
+    "status": "new",
+    "times_seen": 1,
+    "title": "BOINC/boinc-autodock-vina"
+  },
   "https://github.com/Brainchip-Inc/symphony-akida": {
     "first_seen": "2026-12-07",
     "last_score": 0.8,
@@ -1114,9 +1205,10 @@
   },
   "https://github.com/CMU-CREATE-Lab/deep-smoke-machine": {
     "first_seen": "2026-11-02",
-    "last_score": 12.5,
+    "last_score": 12.6,
+    "last_seen": "2026-12-28",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "CMU-CREATE-Lab/deep-smoke-machine"
   },
   "https://github.com/DIRACGrid/diracx": {
@@ -1162,6 +1254,13 @@
     "status": "new",
     "times_seen": 2,
     "title": "Haidra-Org/horde-worker-reGen"
+  },
+  "https://github.com/Keven-Crick/esp32-space-observatory": {
+    "first_seen": "2026-12-28",
+    "last_score": 51.8,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Keven-Crick/esp32-space-observatory"
   },
   "https://github.com/KnowFlow/KnowFlow_AWM": {
     "first_seen": "2026-11-09",
@@ -1235,6 +1334,13 @@
     "times_seen": 1,
     "title": "Wonderfall/dockerfiles"
   },
+  "https://github.com/aisathome/aisathome": {
+    "first_seen": "2026-12-28",
+    "last_score": 1.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "aisathome/aisathome"
+  },
   "https://github.com/chausner/BoincRpc": {
     "first_seen": "2026-11-30",
     "last_score": 1.2,
@@ -1306,6 +1412,13 @@
     "times_seen": 1,
     "title": "getlantern/unbounded"
   },
+  "https://github.com/hulsedev/hulse-py": {
+    "first_seen": "2026-12-28",
+    "last_score": 0.6,
+    "status": "new",
+    "times_seen": 1,
+    "title": "hulsedev/hulse-py"
+  },
   "https://github.com/invpe/GridShell": {
     "first_seen": "2026-11-30",
     "last_score": 1.2,
@@ -1351,15 +1464,17 @@
   "https://github.com/marius311/boinc-server-docker": {
     "first_seen": "2026-10-26",
     "last_score": 12.7,
+    "last_seen": "2026-12-28",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "marius311/boinc-server-docker"
   },
   "https://github.com/minecrafthome/minecrafthome": {
     "first_seen": "2026-11-02",
     "last_score": 12.0,
+    "last_seen": "2026-12-28",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "minecrafthome/minecrafthome"
   },
   "https://github.com/panoptes/POCS": {
@@ -1444,9 +1559,10 @@
   },
   "https://github.com/stas-sl/esphome-sound-level-meter": {
     "first_seen": "2026-10-26",
-    "last_score": 13.2,
+    "last_score": 13.3,
+    "last_seen": "2026-12-28",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "stas-sl/esphome-sound-level-meter"
   },
   "https://github.com/suchow/awesome-crowds": {
@@ -1455,6 +1571,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "suchow/awesome-crowds"
+  },
+  "https://github.com/vorot93/rust-boinc-rpc": {
+    "first_seen": "2026-12-28",
+    "last_score": 0.8,
+    "status": "new",
+    "times_seen": 1,
+    "title": "vorot93/rust-boinc-rpc"
   },
   "https://github.com/wq/wq": {
     "first_seen": "2026-10-26",
@@ -1466,9 +1589,10 @@
   },
   "https://github.com/wq/wq.app": {
     "first_seen": "2026-11-02",
-    "last_score": 12.2,
+    "last_score": 12.1,
+    "last_seen": "2026-12-28",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "wq/wq.app"
   },
   "https://github.com/wq/wq.db": {
@@ -1506,6 +1630,13 @@
     "times_seen": 1,
     "title": "PLAYSTATION\u00ae3 Helps Folding@home Become The First Distributed Computing Network To Reach The Petaflop Milestone Reached "
   },
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb2d0T3kxYW93VDRscEszZ29VN3BXTExOa1NkT2YybWw3WVdFN3pBNHVsUU4ycG5LVHBibG5xYnhNeUQ4UzFQVnF3WkJHS1E0VlowU05Va0VfRjMxT29TNkoyQk15TVUwZnM1TnFfYlN3RlRIdW5KUS10UVplNFFXeHNhUWdlZlJOdU51bDRYWmUxU2QzX0trdDZGZWJTOEpLQnBmclNNLWt5elRBRUV4eXJ4MHRIaTE1LWxGeURDX3FoS3Jrd0hTbnlwb2FSQU1BbHVZUXk5QVZ1bUpHblRVN1VPT2VZaVlQQXc?oc=5": {
+    "first_seen": "2026-12-28",
+    "last_score": 4.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "High-Performance Physics Simulations Using Multi-Core CPUs and GPGPUs in a Volunteer Computing Context - D\u2011Wave Quantum"
+  },
   "https://news.google.com/rss/articles/CBMiTkFVX3lxTE14emlsTksxMXk0QWlsN2lWQ2JuU1d6ZnVINWNQNVYwWDFyV2RuTXhvc2dtU2d6ZTBwRVJpalRSWWZ2Ql9WNDNUZFJpRE5lUQ?oc=5": {
     "first_seen": "2026-11-09",
     "last_score": 4.0,
@@ -1523,8 +1654,9 @@
   "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWkVxUkktU3prN2g5VkwwODgzTTF4b1BDaVMyS1VzM0VJSkd5aGo0Y1ZiWGhxSHRrdFJzdndYNEg0M2o0UkhBR0lfMkljc2dHeFNvLVRTX0FkNmdTemJVWjBscThDTFdmUmEzTVRxWEdiYmxPX0J4aGdEdmJKSXFpOUI1MA?oc=5": {
     "first_seen": "2026-11-02",
     "last_score": 4.0,
+    "last_seen": "2026-12-28",
     "status": "new",
-    "times_seen": 1,
+    "times_seen": 2,
     "title": "Volunteer Computing Could Help Expand Data Centers Without Large Negative Effects - The Unseen and The Unsaid"
   },
   "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaFF6cU5DV2pueVNhdk1DajVUNGEwUndqLWYxWTlydVBZRnMxX2o2QWlEREs2VFJSQmRHTUpzLWlzSTVwVUNIWUhBcG82N1ZBSDJyODNhZmY3ZmtTYWJSeEZXRGoxc3RIcDJCU2JHaXpveHJqeTJMcTh3OWVobF9VU2lzdk9xaUdjc3REaExhV0xkQ0lRRWxtMQ?oc=5": {
@@ -1533,6 +1665,13 @@
     "status": "new",
     "times_seen": 1,
     "title": "Fake Browser Updates Lead to BOINC Volunteer Computing Software - Huntress"
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3Q4M1ZpTVg5SVVNSUxOeENsdjZFN0E4b3VRaDJQR3JCaEhXcjNIVFFjR0dyaEFlazViSDdmbjNfdXZ6YlkxVE5uMUhFRklxdjJDV3NoZ09pUHVqVWZDLXF6MTVEcms0aEZBSENBb1VHVlJZb3J1dHprQldUVTJMNzJmTDhWX3BkdXEyUXVBNDlieHp5eTdnbElmT25oekNsU1YxVkU1X0dPLXAtbk9OaHl6R1ZFQW9z?oc=5": {
+    "first_seen": "2026-12-28",
+    "last_score": 6.0,
+    "status": "new",
+    "times_seen": 1,
+    "title": "Behind The Scenes Of Folding@Home: How Do You Fight A Virus With Distributed Computing? - Hackaday"
   },
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOWpHZ3JraE92VWJtb3VOMENnQWFJS3IySkd0cWlRSnNxbjZuckYtdldFMGRONGoyZ1FxRzZIdFRUVklIdjhjbUYyXzVRbWdaamJnNHBlbW83RHk5M0xsWU9rZURUdWRxWFp6SkJNWEV6UHhNOVVwSUVNU1hObTNobm9ZbFVsYVM1c2xMbC00TXhSdnFmbkh3THhZNGtCaExVVlNHN3plY2VhY21yWjdCWWpDMEdqVFhpNnc?oc=5": {
     "first_seen": "2026-11-09",
