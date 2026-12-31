@@ -144,6 +144,7 @@ Academic insights and deep technical dives into distributed volunteer computing.
 - 📄 **[Boltz-1: Open-source biomolecular structure prediction](https://doi.org/10.1101/2024.11.19.624167)** (bioRxiv, 2024) - First open-source model matching AlphaFold3 accuracy. ([Repo](https://github.com/jwohlwend/boltz))
 - 📄 **[Cislunar Orbit Stability Census via VC](https://doi.org/10.20944/preprints202604.0498.v2)** (Preprints, 2026) - Uses BOINC and deep learning for 1M orbit stability analysis.
 - 📄 **[Distributed Deep Learning Using VC-Like Paradigm](https://arxiv.org/abs/2103.08894)** (arXiv, 2021) - 70-90% cost reduction using volunteer computing paradigm for distributed deep learning.
+- 📄 **[Proof of Training: Shbeeb Coin](https://shbeebcoin.com/paper)** (2026) - Bitcoin-style GPU chain that pays a quarter of each block to trainers whose exact-integer training other nodes replay bit for bit; open source. ([Repo](https://github.com/shbeebsloan-cyber/shbeeb-chain))
 
 ---
 
